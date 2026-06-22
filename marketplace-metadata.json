@@ -1,0 +1,54 @@
+{
+  "skillId": "bo-movie",
+  "name": {
+    "zh-CN": "波哥看电影",
+    "en": "bo-movie"
+  },
+  "category": "content-creation",
+  "subcategory": "movie-recommendation",
+  "version": "1.0.0",
+  "description": {
+    "zh-CN": "每日经典电影推荐 HTML 卡片生成器。暗调书卷气风格，主题色跟着电影走，7 段式固定结构，配套纯文字版用于图文/视频号/朋友圈。",
+    "en": "Daily classic movie recommendation HTML card generator. Dark vintage style with theme color adapting to the film. Fixed 7-section structure with text version for cross-platform sharing."
+  },
+  "tags": [
+    "movie",
+    "film",
+    "recommendation",
+    "HTML",
+    "card",
+    "content-creation",
+    "dark-theme",
+    "vintage"
+  ],
+  "triggerWords": [
+    "推荐电影",
+    "经典电影卡片",
+    "每日电影",
+    "波哥看电影",
+    "电影推荐卡片"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/dnf1880-pixel/bo-movie",
+  "documentation": "https://github.com/dnf1880-pixel/bo-movie/blob/main/SKILL.md",
+  "maintainer": {
+    "github": "dnf1880-pixel",
+    "role": "individual-developer"
+  },
+  "requirements": {
+    "runtime": ["python>=3.8", "curl"],
+    "permissions": ["file-write"],
+    "externalDependencies": []
+  },
+  "outputs": [
+    {
+      "type": "html-file",
+      "naming": "movie_recommendation_YYYYMMDD.html",
+      "estimatedSize": "150-400KB"
+    },
+    {
+      "type": "text-block",
+      "usage": "social-media-posting"
+    }
+  ]
+}
